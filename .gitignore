@@ -1,0 +1,26 @@
+# Nextflow
+work/
+.nextflow/
+.nextflow.log*
+.nextflow_history
+
+# Pipeline outputs
+results/
+
+# Conda / env caches
+.conda/
+conda/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Python (for helper scripts)
+__pycache__/
+*.pyc
